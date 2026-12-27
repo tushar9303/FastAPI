@@ -43,7 +43,7 @@ def get_file(filename: str):
     return {
         "message": "File retrieved successfully",
         "Filename": filename,
-        "file_Url": f"http://127.0.0.1:8000/files/{filename}"
+        "file_Url": f"http://127.0.0.1:8000/uploads/{filename}"
     }
 
 @app.get("/")
