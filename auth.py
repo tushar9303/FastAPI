@@ -76,7 +76,7 @@ def verify_token(token: str = Header(...)):
 
 @app.get("/protected")
 def protected_route(username: str = Depends(verify_token)):
-    return {"message": f"Hello, {username}. You have access to this protected Route."}
+    return {"message": f"Hello, {username}. You have access to this protected route."}
 
 @app.get("/protected_oauth")
 def protected_route_oauth(username: str = Depends(Verify_token_o)):
