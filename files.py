@@ -8,4 +8,5 @@ app = FastAPI()
 #step 1: Ensire upload folder exists
 UPLOAD_DIR = "uploads"
 
-if n
+if not os.path.exists(UPLOAD_DIR):
+    os.makedirs(UPLOAD_DIR)
