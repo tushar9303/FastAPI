@@ -22,4 +22,4 @@ def rate_limit_handler(request: Request, exc: RateLimitExceeded):
 @app.get("/data")
 @limiter.limit("5/minute")
 def get_data(request: Request):
-    return {"message": "This is some data."}
+    return {"message": "This is some test data."}
